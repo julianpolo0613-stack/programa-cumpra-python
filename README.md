@@ -1,4 +1,4 @@
-# programa-cumpra-python# Programa para calcular el valor de una compra
+# programa-compra-python# Programa para calcular el valor de una compra
 
 **Autor:** Alden Julian Garzon Polo  
 **Descripción:** Programa desarrollado en Python que recorre una lista de productos, valida que sus precios y cantidades sean correctos, calcula el subtotal de cada uno mediante una función y muestra el valor total de la compra.
